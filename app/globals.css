@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f4f1ea;
+  color: #111111;
+}
+
+.drop-cap::first-letter {
+  float: left;
+  font-family: var(--font-syne), sans-serif;
+  font-size: 3.8rem;
+  line-height: 0.85;
+  font-weight: 800;
+  padding-right: 0.65rem;
+  padding-top: 0.2rem;
+  color: #d92323;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
